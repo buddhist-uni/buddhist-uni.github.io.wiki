@@ -106,7 +106,11 @@ See [this guide](https://www.cloudbees.com/blog/yaml-tutorial-everything-you-nee
 The title of the work.
 This field is **required** for all items in the library.
 
-If a word in the title needs to be italicized, add an asterisk before and after.
+If a word in the title needs to be italicized, add an asterisk before and after it:
+
+```yaml
+title: "The Meaning of *sati*: Memory or Mindfulness?"
+```
 
 ### Authors
 
@@ -143,35 +147,37 @@ If there are multiple editors, put them into one long string separated by " and 
 
 ### external_url
 
-This is the main link to the item in question.
+This is the main link to the item.
 
 The link must be to the actual item itself and not to e.g. a review.
-Canonical (i.e. from the original publisher) links are preferred where possible.
+Canonical (i.e. from the original publisher) links are preferred if possible.
 
-Links to Google Drive don't go here, but have a dedicated field below.
+Note that links to Google Drive don't go here. They have a dedicated field below.
 
 ### source_url
 
-The canonical url may be undesirable if it's a redirect url (such as a DOI), a very confusing webpage, a poor quality PDF, grouped together with other content, served only over http, etc.
+The canonical url may be undesirable if it's a redirect url (such as a DOI), a confusing webpage, a poor quality PDF, grouped together with other content, served only over http, etc.
 
-In such cases, the canonical url (or similar) may be put here in "source_url" and a better url should be placed in external if one is available.
+In such cases, the canonical url (or similar) may be put here in "source_url" and a better url should be placed in external_url if one is available.
+
+These URLs will be checked monthly to ensure that they are still live and will be updated as needed.
 
 ### Drive Links
 
 This field is a list of Google Drive links to the item in question.
 
-Usually there will only be one link (to a PDF or MP3), but the list allows for multiple links if the work is available in multiple `formats` (see below).
+Usually there will only be one link (to a PDF), but the list allows for multiple links if the work is available in multiple `formats` (see below).
 
 ### File Links
 
-If the file is hosted directly by OBU, its handles will appear here.
+If the file is hosted directly by OBU, its file handles will appear here.
 
 ### Formats
 
 This array tells the formats of the Drive and file links above.
 By default, this is `formats: [mp3]` for `av` works and `formats: [pdf, epub]` for everything else.
 
-Erase this template line if you're okay with the default.
+Erase this template line if you're okay with the defaults.
 
 ### Status
 
@@ -182,15 +188,13 @@ For more information about how this works, see the [collection policy](https://b
 
 ### Course and Tags
 
-The course field gets the slug of the `_tag` / `_course` that this piece of content belongs to, and the tags list is for all the topics this item is related to.
-
-Khemarato Bhikkhu will help you fill these out.
+The course field gets the slug of the `_tag` or `_course` that this piece of content belongs to, and the tags list is for all the topics this item is related to.
 
 ### Year and Month
 
-This is when the work was first published, approximately.
+When the work was first published, approximately.
 
-The year (e.g. `year: 2013`) is **required** for **all** items.
+The year (e.g. `year: 2013`) is **required for all** items.
 If it's unknown, make an educated guess and add a comment explaining what you know, for example:
 ```yaml
 year: 1999 # sometime 1995–2003
@@ -208,11 +212,11 @@ Then simply copy and paste the OLID to this field and the cover will appear on t
 
 ### OCLC
 
-This is the [WorldCat](https://www.worldcat.org/) identifier, added only for copyrighted monographs.
+This is the [WorldCat](https://www.worldcat.org/) identifier, added for copyrighted monographs.
 
 ### Journal
 
-The periodical an `article` was published in.
+The periodical that an article was published in.
 
 This field is used IFF the item is an `article`.
 
@@ -225,14 +229,14 @@ The company or organization which published a work.
 
 Required for monographs, it must be absent from booklets and is optional for other categories.
 
-Publisher can be a slug (`bps`) or a string (`"Little Co"`).
+Publisher can be a slug (`bps`) or a string (`"Acme Corp"`).
 See [`_publishers`](https://github.com/buddhist-uni/buddhist-uni.github.io/tree/main/_publishers) for the list of slugs.
 
 If a string publisher is specified, you should also provide an "address" which is simply the city or country where a work was published, e.g. `address: "New York"`
 
 ### Volume
 
-If you know the Volume number for the journal, supply it here.
+If you know the volume number for the journal issue, supply it here.
 
 ### Series
 
@@ -242,26 +246,26 @@ First, create a `_series/` file for the series as a whole, then add all the item
 
 ### Number
 
-This is either the number in the series or the number in the volume if present.
+This is either the number in the series or the number in the volume.
 
 This field is required if `series` is present.
 
 ### Book
 
-`papers` and `excerpts` must have either booktitle or from_book set.
+`papers` and `excerpts` must have either `booktitle` OR `from_book` set.
 
-`from_book` takes a slug for a `monograph` and `booktitle` takes a simple string.
+`from_book` takes a `monograph` slug and `booktitle` takes a simple string.
 
 ### Pages
 
-Either a page count or page range.
+Either a page count or a page range.
 
 If this is a journal article or book excerpt, specify the page range in the format `pages: "5--24"`.
 
 For other written works, specify the number of ~A4-sized pages it would take to print the work.
-For example, a 100-page, A5-sized booklet would have `pages: 50`
+For example, a 100-page, A5-sized booklet should have `pages: 50`
 
-This field is required for all works besides `av` and `canon`.
+This field is required for all works other than `reference`, `av` and `canon`.
 
 ### Chapter
 
@@ -271,7 +275,7 @@ The chapter number for an excerpt or paper if known.
 
 The duration of an Audio/Video recording.
 
-This field must be a whole number and is required for all `av` items.
+This field must be a whole number of minutes and is required for all `av` items.
 
 ### Frontmatter end `---`
 
@@ -285,11 +289,16 @@ The typical item in the library starts with a catchy pull quote from the work an
 > It was the best of times,
 > it was the worst of times...
 
-A book about some specific topic recommended for people interested in a particular question or dilemma.
+A book about some specific topic
+recommended for people interested in
+some particular question or dilemma.
 ```
 
 Crafting this prose is more art than science, but know that the first paragraph will get featured independently on the tag pages.
-If the pull quote is e.g. from the abstract and summarizes the work well, the prose description may sometimes be omitted.
+If the pull quote is e.g. from the abstract and summarizes the work well, the prose description may sometimes be omitted and the number of pull quotes can sometimes vary as well.
 
-Below these paragraphs is the place to put links to additional information, related works, etc if any are relevant.
+Below these paragraphs is the place to add links to additional information, related works, etc.
 
+## Finishing Up
+
+Once you're satisfied with your new addition(s), put up a PR and Khemarato Bhikkhu will review it!
