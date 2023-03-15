@@ -23,11 +23,11 @@ These break down as follows:
 - Books with professional publishers are "monographs"
 - Self-published writings shorter than a book are called "essays"
 - **unless** they were published as _part_ of a book, in which case it's an "excerpt".
-- If a research paper is published in a journal or periodical, that's an "article"
-- If it was a published in an edited volume, it's a "paper".
+- If a research paper was published in a journal or periodical, that's an "article"
+- If it was published in an edited volume, that's a "paper".
 - "Reference" is basically anything else.
 
-Simple! 😆
+Simple! 🙈
 
 ## The Filename
 
