@@ -41,7 +41,7 @@ Library item filenames should be in the form: `work-title_author.md` Where:
 - Works with two authors should just list their last names `last1-last2`
 - `-et-al` can be added to the end for works with many authors
 - authors with entries in the [`_authors`](https://github.com/buddhist-uni/buddhist-uni.github.io/tree/main/_authors) folder should use that slug instead of their full name (e.g. just `some-title_appleton.md` instead of `some-title_appleton-naomi.md`)
-- The entire title must not contain spaces, apostrophes, quotes, uppercase letters or unicode characters.
+- The entire filename must not contain spaces, apostrophes, quotes, uppercase letters or unicode characters.
 
 ## The template
 
