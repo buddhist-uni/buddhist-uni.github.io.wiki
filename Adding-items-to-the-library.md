@@ -27,23 +27,25 @@ These break down as follows:
 - If it was a published in an edited volume, it's a "paper".
 - "Reference" is basically anything else.
 
+Simple! 😆
+
 ## The Filename
 
-Once you've decided which subfolder to add your item, your new entry will need a name.
-The filename is important as Jekyll will use the name to generate the new URL for your item.
+Once you've decided which subfolder your new item belongs in, your new entry will need a name.
+The filename is important as Jekyll will use the name to generate the URL for the item.
 
-Library item filenames should be in the form: `work-title_work-author.md` Where:
+Library item filenames should be in the form: `work-title_author.md` Where:
 
-- The work title slug should usually not start with `a-` or `the-`
-- The author's names should come after the only underscore, in alphabetical format
-- Works with two authors should just list their last names
-- `-et-al` can be added for works with many authors
-- authors with entries in the `_authors` db should use that slug instead (e.g. just `_appleton.md` not `_appleton-naomi.md`)
+- The work-title slug should usually not start with `a-` or `the-`
+- The author's names should come after an underscore, in last-first format
+- Works with two authors should just list their last names `last1-last2`
+- `-et-al` can be added to the end for works with many authors
+- authors with entries in the [`_authors`](https://github.com/buddhist-uni/buddhist-uni.github.io/tree/main/_authors) folder should use that slug instead of their full name (e.g. just `some-title_appleton.md` instead of `some-title_appleton-naomi.md`)
 - The entire title must not contain spaces, apostrophes, quotes, uppercase letters or unicode characters.
 
 ## The template
 
-Whenever I make a new entry, I first paste this template as the body of the file:
+Whenever I make a new entry, I first paste this template as the body of the new file:
 
 ```markdown
 ---
@@ -72,10 +74,10 @@ journal:
 publisher: 
 address: ""
 volume: 
-from_book: 
-booktitle: ""
 series: 
 number: 
+from_book: 
+booktitle: ""
 pages: "--"
 chapter: 
 minutes: 
@@ -86,10 +88,10 @@ minutes:
 ```
 
 Don't worry!
-You won't need to fill in every field (or even most fields) for every item.
+You won't need to fill in most of these.
 Having a template just means that you won't accidentally forget or mistype a field.
 
-Let's go through this template one line at a time.
+Let's go through this template one line at a time to understand it.
 
 ### Frontmatter `---`
 
@@ -176,9 +178,118 @@ Erase this template line if you're okay with the default.
 Works of especially high quality will be `status: featured`.
 For most works, simply erase this line.
 
+For more information about how this works, see the [collection policy](https://buddhistuniversity.net/COLLECTION_POLICY/) document.
+
 ### Course and Tags
 
-The course field gets the slug of the `_tags` / `_courses` that this piece of content belongs to, and the tags list is for all the topics this item is related to.
+The course field gets the slug of the `_tag` / `_course` that this piece of content belongs to, and the tags list is for all the topics this item is related to.
 
+Khemarato Bhikkhu will help you fill these out.
 
+### Year and Month
+
+This is when the work was first published, approximately.
+
+The year (e.g. `year: 2013`) is **required** for **all** items.
+If it's unknown, make an educated guess and add a comment explaining what you know, for example:
+```yaml
+year: 1999 # sometime 1995–2003
+```
+
+Month is the first three letters of the month name in lower case, e.g. `month: sep` if known.
+
+### OLID
+
+This is an OpenLibrary ID.
+
+We use the OpenLibrary [API](https://openlibrary.org/dev/docs/api/covers) for monograph covers.
+If you're adding a new monograph and want it to have a pretty picture of the cover, find (or add) the book on [OpenLibrary](https://openlibrary.org/) and upload a snazzy cover image for it there.
+Then simply copy and paste the OLID to this field and the cover will appear on the site. 🪄
+
+### OCLC
+
+This is the [WorldCat](https://www.worldcat.org/) identifier, added only for copyrighted monographs.
+
+### Journal
+
+The periodical an `article` was published in.
+
+This field is used IFF the item is an `article`.
+
+Journal can be a slug (`journal: jjrs`) or a string (`journal: "Good Housekeeping"`).
+See [`_journals`](https://github.com/buddhist-uni/buddhist-uni.github.io/tree/main/_journals) for the list of available journal slugs.
+
+### Publisher and Address
+
+The company or organization which published a work.
+
+Required for monographs, it must be absent from booklets and is optional for other categories.
+
+Publisher can be a slug (`bps`) or a string (`"Little Co"`).
+See [`_publishers`](https://github.com/buddhist-uni/buddhist-uni.github.io/tree/main/_publishers) for the list of slugs.
+
+If a string publisher is specified, you should also provide an "address" which is simply the city or country where a work was published, e.g. `address: "New York"`
+
+### Volume
+
+If you know the Volume number for the journal, supply it here.
+
+### Series
+
+This is a slug to a `_series` object, used to tie N, numbered items together.
+
+First, create a `_series/` file for the series as a whole, then add all the items in that series, setting `series: my-new-series`
+
+### Number
+
+This is either the number in the series or the number in the volume if present.
+
+This field is required if `series` is present.
+
+### Book
+
+`papers` and `excerpts` must have either booktitle or from_book set.
+
+`from_book` takes a slug for a `monograph` and `booktitle` takes a simple string.
+
+### Pages
+
+Either a page count or page range.
+
+If this is a journal article or book excerpt, specify the page range in the format `pages: "5--24"`.
+
+For other written works, specify the number of ~A4-sized pages it would take to print the work.
+For example, a 100-page, A5-sized booklet would have `pages: 50`
+
+This field is required for all works besides `av` and `canon`.
+
+### Chapter
+
+The chapter number for an excerpt or paper if known.
+
+### Minutes
+
+The duration of an Audio/Video recording.
+
+This field must be a whole number and is required for all `av` items.
+
+### Frontmatter end `---`
+
+This line tells Jekyll that the Yaml data is over and we're ready to start supplying Markdown.
+
+## The Markdown description
+
+The typical item in the library starts with a catchy pull quote from the work and then has a description of the work, in the form:
+
+```markdown
+> It was the best of times,
+> it was the worst of times...
+
+A book about some specific topic recommended for people interested in a particular question or dilemma.
+```
+
+Crafting this prose is more art than science, but know that the first paragraph will get featured independently on the tag pages.
+If the pull quote is e.g. from the abstract and summarizes the work well, the prose description may sometimes be omitted.
+
+Below these paragraphs is the place to put links to additional information, related works, etc if any are relevant.
 
