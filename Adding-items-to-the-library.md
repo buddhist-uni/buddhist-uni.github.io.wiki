@@ -299,6 +299,15 @@ If the pull quote is e.g. from the abstract and summarizes the work well, the pr
 
 Below these paragraphs is the place to add links to additional information, related works, etc.
 
+## A Shortcut
+
+If the item you're adding is an academic article, there's a good chance it's in the OpenAlex Database.
+To search for it there and automatically draft a preliminary OBU entry from their data, run:
+
+```bash
+python3 scripts/openaleximporter.py
+```
+
 ## Finishing Up
 
 Once you're satisfied with your new addition(s), put up a PR and Khemarato Bhikkhu will review it!
