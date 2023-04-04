@@ -194,7 +194,7 @@ The `course: ` field gets the slug of the _tag or _course that this piece of con
 
 The `tags: ` list contains the _tags (or slugified keywords) that this work is also related to.
 
-For example, an article of monks in Thailand helping the poor might get `course: engaged` to mark it as primarily about "Engaged Buddhism" and `tags: [thai]` to show that it's also about "Thai Buddhism."
+For example, an article about monks in Thailand helping the poor might get `course: engaged` to mark it as primarily about "Engaged Buddhism" and `tags: [thai]` to show that it's also about "Thai Buddhism."
 
 ### Year and Month
 
@@ -206,15 +206,15 @@ If it's unknown, make an educated guess and add a comment explaining what you kn
 year: 1999 # sometime 1995–2003
 ```
 
-Month is the first three letters of the month name in lower case, e.g. `month: sep` if known.
+Month is the first three letters of the month name in lower case, e.g. `month: sep` if known. This field is not required.
 
 ### OLID
 
-This is an OpenLibrary ID.
+This is an [OpenLibrary](https://openlibrary.org/) ID.
 
 We use the OpenLibrary [API](https://openlibrary.org/dev/docs/api/covers) for monograph covers.
-If you're adding a new monograph and want it to have a pretty picture of the cover, find (or add) the book on [OpenLibrary](https://openlibrary.org/) and upload a snazzy cover image for it there.
-Then simply copy and paste the OLID to this field and the cover will appear on the site. 🪄
+If you're adding a new book and want it to have a pretty picture of the cover, find (or add) the book on [OpenLibrary](https://openlibrary.org/search) and upload a snazzy cover image for it there.
+Then simply copy and paste the OLID to this field and the cover will magically appear on the site. 🪄
 
 ### OCLC
 
@@ -224,21 +224,20 @@ This is the [WorldCat](https://www.worldcat.org/) identifier, added for copyrigh
 
 The periodical that an article was published in.
 
-This field is used IFF the item is an `article`.
+This field is used if and only if the item is an `article`.
 
-Journal can be a slug (`journal: jjrs`) or a string (`journal: "Good Housekeeping"`).
-See [`_journals`](https://github.com/buddhist-uni/buddhist-uni.github.io/tree/main/_journals) for the list of available journal slugs.
+Journal can be a [_journals](https://github.com/buddhist-uni/buddhist-uni.github.io/tree/main/_journals) slug (`journal: jjrs`) or a string (`journal: "Good Housekeeping"`).
 
 ### Publisher and Address
 
 The company or organization which published a work.
 
-Required for monographs, it must be absent from booklets and is optional for other categories.
+Required for monographs, it must be absent from booklets and is optional for all other categories.
 
 Publisher can be a slug (`bps`) or a string (`"Acme Corp"`).
-See [`_publishers`](https://github.com/buddhist-uni/buddhist-uni.github.io/tree/main/_publishers) for the list of slugs.
+See [`_publishers`](https://github.com/buddhist-uni/buddhist-uni.github.io/tree/main/_publishers) for the list of possible slugs (or to add a new publisher).
 
-If a string publisher is specified, you should also provide an "address" which is simply the city or country where a work was published, e.g. `address: "New York"`
+If a string publisher is specified, you should probably also provide an "address" which is simply the city or country where a work was published, e.g. `address: "New York"`
 
 ### Volume
 
