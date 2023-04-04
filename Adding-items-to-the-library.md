@@ -190,7 +190,11 @@ For more information about what this flag does and how to determine when to use 
 
 ### Course and Tags
 
-The course field gets the slug of the `_tag` or `_course` that this piece of content belongs to, and the tags list is for all the topics this item is related to.
+The `course: ` field gets the slug of the _tag or _course that this piece of content primarily belongs to (i.e. the folder it's in in Google Drive).
+
+The `tags: ` list contains the _tags (or slugified keywords) that this work is also related to.
+
+For example, an article of monks in Thailand helping the poor might get `course: engaged` to mark it as primarily about "Engaged Buddhism" and `tags: [thai]` to show that it's also about "Thai Buddhism."
 
 ### Year and Month
 
