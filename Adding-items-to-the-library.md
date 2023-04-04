@@ -183,10 +183,10 @@ Erase this template line if you're okay with the defaults.
 
 ### Status
 
-Works of especially high quality will be `status: featured`.
-For most works, simply erase this line.
+Works of especially high quality which you thoroughly enjoyed and enthusiastically recommend should get `status: featured`.
+For most works, however, you will simply erase this line.
 
-For more information about how this works, see the [collection policy](https://buddhistuniversity.net/COLLECTION_POLICY/) document.
+For more information about what this flag does and how to determine when to use it, see the [collection policy](https://buddhistuniversity.net/COLLECTION_POLICY/) document.
 
 ### Course and Tags
 
