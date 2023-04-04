@@ -259,7 +259,7 @@ This field is required if `series` is present.
 
 `papers` and `excerpts` must have either `booktitle` OR `from_book` set.
 
-`from_book` takes a `monograph` slug and `booktitle` takes a simple string.
+`from_book` takes a `_content/monograph/` slug and `booktitle` takes a simple string.
 
 ### Pages
 
@@ -284,7 +284,7 @@ This field must be a whole number of minutes and is required for all `av` items.
 
 ### Frontmatter end `---`
 
-This line tells Jekyll that the Yaml data is over and we're ready to start supplying Markdown.
+This line tells Jekyll that the Yaml data is over and we're ready to start supplying the page's main Markdown content.
 
 ## The Markdown description
 
@@ -296,13 +296,15 @@ The typical item in the library starts with a catchy pull quote from the work an
 
 A book about some specific topic
 recommended for people interested in
-some particular question or dilemma.
+some particular question.
 ```
 
 Crafting this prose is more art than science, but know that the first paragraph will get featured independently on the tag pages.
-If the pull quote is e.g. from the abstract and summarizes the work well, the prose description may sometimes be omitted and the number of pull quotes can sometimes vary as well.
+If the pull quote is e.g. from the abstract and summarizes the work well, the prose description may be omitted and you can include multiple pull quotes as well if so inclined.
 
-Below these paragraphs is the place to add links to additional information, related works, etc.
+Below these paragraphs is the place to add miscellaneous notes, such as links to additional information, related works, critical responses, necessary context, etc.
+
+This markdown is processed into HTML by Kramdown so for formatting questions, see [their documentation](https://kramdown.gettalong.org/quickref.html).
 
 ## A Shortcut
 
@@ -313,6 +315,8 @@ To search for it there and automatically draft a preliminary OBU entry from thei
 python3 scripts/openaleximporter.py
 ```
 
+But note that this is just a draft and will require you to fill in any missing or incorrect information.
+
 ## Finishing Up
 
-Once you're satisfied with your new addition(s), put up a PR and Khemarato Bhikkhu will review it!
+Once you're satisfied with your new addition(s), put up a [Pull Request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request) and Khemarato Bhikkhu will review it!
