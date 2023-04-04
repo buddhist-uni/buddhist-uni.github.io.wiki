@@ -2,7 +2,7 @@ This guide will help walk you through how to add a new item to the library.
 
 ## Category
 
-The first thing you'll have to determine is whether the item has already been added to the library already! Try [searching for it](https://buddhistuniversity.net/search/) first to make sure it has yet to be added before continuing on.
+The first thing you'll have to determine is whether the item has been added to the library already! Try [searching for it](https://buddhistuniversity.net/search/) first to make sure it has yet to be added before continuing on.
 
 Once you've confirmed that it needs to be added, you'll then have to consider what _kind_ of item is it?
 
