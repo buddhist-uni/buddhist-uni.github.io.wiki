@@ -1,4 +1,8 @@
-This guide will help walk you through how to add a new item to the library.
+## Introduction
+
+After a work is [accepted](https://buddhistuniversity.net/COLLECTION_POLICY/) for inclusion in the [Drive Library](https://drive.google.com/open?id=1RJi6bEXa25zizGdsm5evCycYuY6a2D8r), it will need to be coded up for addition to the website.
+
+This is done by adding a new markdown file to the [`_content/`](https://github.com/buddhist-uni/buddhist-uni.github.io/tree/main/_content) folder in our repository. This guide will walk you through how to write one of those files.
 
 ## Category
 
@@ -195,6 +199,14 @@ The `course: ` field gets the slug of the _tag or _course that this piece of con
 The `tags: ` list contains the _tags (or slugified keywords) that this work is also related to.
 
 For example, an article about monks in Thailand helping the poor might get `course: engaged` to mark it as primarily about "Engaged Buddhism" and `tags: [thai]` to show that it's also about "Thai Buddhism."
+
+Tags should primarily be _tag slugs from [**the tag ontology**](https://buddhistuniversity.net/tag-ontology).
+
+A work should not usually be tagged with both a tag and that tag's immediate parent or sibling.
+For example, a work about `thai` Buddhism is obviously also about `theravada` and a work about `philosophy` is clearly also about right `view`. Just one of these tags will suffice.
+Similarly, wanting to tag a work with siblings (e.g. `chan` and `tantric`) is a good sign to consider a broader tag instead (in this case, perhaps `mahayana-roots`?).
+
+You may add tags that aren't slugs if the work is specifically about something not currently in the ontology (e.g. `avijja`). Such keywords are still helpful for search and may help identify topics for future addition.
 
 ### Year and Month
 
