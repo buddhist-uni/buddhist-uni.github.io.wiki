@@ -124,7 +124,7 @@ If a title contains a double quote, escape it with a slash:
 title: "What is the \"Best\" Meditation Technique?"
 ```
 
-(OR use Unicode `“fancy”` quotes)
+(OR use Unicode `“fancy”` quotes, which don't need to be escaped)
 
 ### Authors
 
@@ -133,6 +133,8 @@ This is a yaml list of author objects.
 An author object is either:
 1. A quoted string containing the full name of the author (e.g. `"Mark Twain"`)
 2. The slug of an `_author/` (e.g. `bodhi` for Bhikkhu Bodhi)
+
+To check if an author already has an entry, check [the authors list](https://buddhistuniversity.net/authors/) on the site. Their name will link to e.g. `https://buddhistuniversity.net/authors/bodhi`: the last part of that URL will be the author's slug.
 
 If there are more than five authors, you can add ` and others` to the end of the fourth author, for example:
 
@@ -144,7 +146,7 @@ authors:
   - "Another Author and others"
 ```
 
-If the work is a sutta, for example, you may erase this field and fill in `translator: ` instead (see below).
+If the work is a sutta, for example, you may erase this field entirely and just fill in `translator: ` instead (see below).
 
 ### Subcat
 
@@ -248,6 +250,8 @@ This field is used if and only if the item is an `article`.
 
 Journal can be a [_journals](https://github.com/buddhist-uni/buddhist-uni.github.io/tree/main/_journals) slug (`journal: jjrs`) or a string (`journal: "Good Housekeeping"`).
 
+See [the full list of journals on the site](https://buddhistuniversity.net/journals/) to check if a journal has a full entry already or not. These links will have the journal slug at the end.
+
 ### Publisher and Address
 
 The company or organization which published a work.
@@ -255,9 +259,9 @@ The company or organization which published a work.
 Required for monographs, it must be absent from booklets and is optional for all other categories.
 
 Publisher can be a slug (`bps`) or a string (`"Acme Corp"`).
-See [`_publishers`](https://github.com/buddhist-uni/buddhist-uni.github.io/tree/main/_publishers) for the list of possible slugs (or to add a new publisher).
+See [the `_publishers` folder](https://github.com/buddhist-uni/buddhist-uni.github.io/tree/main/_publishers) or [the list of publishers on the site](https://buddhistuniversity.net/publishers/) for the list of possible slugs.
 
-If a string publisher is specified, you should probably also provide an "address" which is simply the city or country where a work was published, e.g. `address: "New York"`
+If a publisher is specified, you may also want to provide an "address" which is simply the city or country where a work was published, e.g. `address: "New York"` This field is optional and may be omitted if unknown.
 
 ### Volume
 
@@ -273,7 +277,7 @@ First, create a `_series/` file for the series as a whole, then add all the item
 
 This is either the number in the series or the number in the volume.
 
-This field is required if `series` is present.
+This field is required if `series` is present, optional otherwise.
 
 ### Book
 
