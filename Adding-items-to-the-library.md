@@ -35,19 +35,27 @@ These break down as follows:
 
 Simple! 🙈
 
+## String Types
+
+There are two kinds of strings in our files: **slugs** and **literals**.
+
+**Slugs** are all lowercase and don't contain spaces or special characters. They are used as filenames and as IDs for different files to refer to one another. For example, `course: tranquility-and-insight` in a piece will link that work to the `/courses/tranquility-and-insight` course. By convention, we don't put slugs in quotes to show that they aren't literal strings but are rather references to other OBU "database" objects.
+
+**Literal strings**, by contrast, are wrapped in `"` quote marks and will be displayed or used exactly as written. For example, `editor: "Anna Wintour"` will display her name exactly like that in the work's bibliographic information.
+
 ## The Filename
 
 Once you've decided which subfolder your new item belongs in, your new entry will need a name.
 The filename is important as Jekyll will use the name to generate the URL for the item.
 
-Library item filenames should be in the form: `work-title_author.md` Where:
+Library item filenames should be a slug in the form: `work-title_author.md`. The entire filename must **not** contain spaces, apostrophes, quotes, uppercase letters or unicode characters. It must be entirely lowercase with hyphens and contain at most one underscore.
 
-- The work-title slug should usually not start with `a-` or `the-`
-- The author's names should come after an underscore, in last-first format
+- The `work-title` portion should usually not start with `a-` or `the-`
+- The author's names should come after an underscore, in last(-first) format
 - Works with two authors should just list their last names `last1-last2`
-- `-et-al` can be added to the end for works with many authors
+- `-et-al` can be added for works with many authors
 - authors with entries in the [`_authors`](https://github.com/buddhist-uni/buddhist-uni.github.io/tree/main/_authors) folder should use that slug instead of their full name (e.g. just `some-title_appleton.md` instead of `some-title_appleton-naomi.md`)
-- The entire filename must **not** contain spaces, apostrophes, quotes, uppercase letters or unicode characters. It should be entirely lowercase with hyphens and at most one underscore.
+- It must end in `.md` to show Jekyll that it is a markdown file.
 
 ## The template
 
@@ -59,7 +67,7 @@ title: ""
 authors:
   - 
 subcat: 
-editor: 
+editor: ""
 translator: 
 external_url: ""
 source_url: ""
@@ -89,7 +97,9 @@ chapter:
 minutes: 
 ---
 
-> 
+> pull quote
+
+Description
 
 ```
 
