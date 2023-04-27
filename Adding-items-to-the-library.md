@@ -39,9 +39,11 @@ Simple! 🙈
 
 There are two kinds of strings in our files: **slugs** and **literals**.
 
-**Slugs** are all lowercase and don't contain spaces or special characters. They are used as filenames and as IDs for different files to refer to one another. For example, `course: tranquility-and-insight` in a piece will link that work to the `/courses/tranquility-and-insight` course. By convention, we don't put slugs in quotes to show that they aren't literal strings but are rather references to other OBU "database" objects.
+**Slugs** are all lowercase and don't contain spaces or special characters. They are used as filenames and as IDs for different files to refer to one another. For example, `course: tranquility-and-insight` [in a piece](https://github.com/buddhist-uni/buddhist-uni.github.io/blob/878a323a92ff8851630b56ebe4b8e1a3a579b0e1/_content/canon/mn128.md?plain=1#L7) will link that work to [the `/courses/tranquility-and-insight` course](https://github.com/buddhist-uni/buddhist-uni.github.io/blob/main/_courses/tranquility-and-insight.md). By convention, we don't put slugs in quotes to show that they aren't literal strings but are rather references to other "database" objects.
 
 **Literal strings**, by contrast, are wrapped in `"` quote marks and will be displayed or used exactly as written. For example, `editor: "Anna Wintour"` will display her name exactly like that in the work's bibliographic information.
+
+Note: Numbers are also never put in quotes. For example, `minutes: 5`
 
 ## The Filename
 
