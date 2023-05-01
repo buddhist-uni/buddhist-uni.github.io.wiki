@@ -154,9 +154,11 @@ If there are more than five authors, you can add ` and others` to the end of the
 authors:
   - bodhi
   - sujato
-  - "Someone Else"
+  - "S. B. Else"
   - "Another Author and others"
 ```
+
+Initials in names should end in a dot and a space (e.g. `"P. F. Chang"`) and non-slugified names should use capital letters UNLESS the author explicitly prefers otherwise (e.g. `"ee cummings"` or `"bell hooks"`).
 
 If the work is a sutta, for example, you may erase this field entirely and just fill in `translator: ` instead (see below).
 
@@ -178,13 +180,15 @@ If there are multiple editors, put them into one long string separated by " and 
 This is the main link to the item.
 
 The link must be to the actual item itself and not to e.g. a review.
-Canonical (i.e. from the original publisher) links are preferred if possible.
+It should link to the best version, even if that's not the e.g. publisher's.
+
+If a url points directly to a PDF file (which is encouraged!), the link _must_ begin with `https://` as Chrome no longer supports downloading PDFs from insecure URLs.
 
 Note that links to Google Drive don't go here. They have a dedicated field below.
 
 ### source_url
 
-The canonical url may be undesirable if it's a redirect url (such as a DOI), a confusing webpage, a poor quality PDF, grouped together with other content, served only over http, etc.
+The canonical url (e.g. from the original publisher or author) may be undesirable if it's a redirect (such as a DOI), a confusing webpage, a low-quality PDF, grouped together with other content, served only over http, etc.
 
 In such cases, the canonical url (or similar) may be put here in "source_url" and a better url should be placed in external_url if one is available.
 
