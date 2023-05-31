@@ -89,21 +89,21 @@ Also use this time, of course, to review the contents of the tag. Remove things 
 
 When you're ready to release the tag, make sure to add the images to the production environment first.
 
-## Productionizing the illustration
+## Productionizing the images
 
-In [the `imgs` repository](https://github.com/buddhist-uni/imgs), add the image to [./tags/tags/](https://github.com/buddhist-uni/imgs/blob/main/tags/tags) and add the center values as `[x,y]` to [tags/image_metadata.json](https://github.com/buddhist-uni/imgs/blob/main/tags/image_metadata.json).
+1. In [the `imgs` repository](https://github.com/buddhist-uni/imgs), add the image to [./tags/tags/](https://github.com/buddhist-uni/imgs/blob/main/tags/tags) in a separate branch **and** 
+2. add the center values as `[x,y]` to [tags/image_metadata.json](https://github.com/buddhist-uni/imgs/blob/main/tags/image_metadata.json)
+3. Squash and merge these two changes to `imgs:master`.
+4. In [the `big_img` repo](https://github.com/buddhist-uni/big_imgs/), add the largest resolution ("big") image file to [./banners/footers/](https://github.com/buddhist-uni/big_imgs/blob/main/banners/footers) in a new branch **and**
+5. add the center `[x,y]` data to [./banners/image_metadata.json](https://github.com/buddhist-uni/big_imgs/blob/main/banners/image_metadata.json).
+6. Squash and merge those two changes to `big_imgs:main`
+7. Remove the `use_sirv: true` field 
+from the tag.md to allow it to use the derived illustration images **and**
+8. uncomment the `big_*` fields from the tag.md file to tell Jekyll it can now use the `big_img` banner versions.
 
-Note: After that is pushed, you can only remove the `use_sirv: true` field from the tag.md file _after_ you've rebuilt the `big_imgs` repo!
+Congratulations! The tag should now be using the production-ready webm images instead of the Sirv images.
 
-## Productionizing the footer banner
-
-In [the `big_img` repo](https://github.com/buddhist-uni/big_imgs/), add the largest resolution ("big") image file to [./banners/footers/](https://github.com/buddhist-uni/big_imgs/blob/main/banners/footers) and add the center `[x,y]` data to [./banners/image_metadata.json](https://github.com/buddhist-uni/big_imgs/blob/main/banners/image_metadata.json).
-
-Uncomment the `big_*` fields from the tag.md file to tell Jekyll it can now use the `big_img` derived versions.
-
-Note that after you push this change, it should automatically pick up the previous illustration add, so you can also remove the `use_sirv: true` field at this time.
-
-## Soft launching the tag
+## Publish ("soft launch") the tag
 
 Next, change `status: unpublished` to `status: published` to make the tag publicly visible.
 
