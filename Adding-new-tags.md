@@ -56,7 +56,7 @@ illustration_caption: >-
   (<a href="https://commons.wikimedia.org/wiki/File:original.jpg">Author</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>)
 ```
 
-These files should be at least 500x500 pixels.
+These files should be at least 500x500 pixels.  Uploading a larger size will "zoom in" the preview on the /tags/ page and uploading a smaller size will "zoom out" the preview.
 
 ### Footer banners
 
@@ -75,9 +75,9 @@ image_center_x: 39%
 image_center_y: 51%
 ```
 
-These files should be at least 1024p wide.
+These files must be at least 1024px wide and ideally at least 1920px wide as this is the widest size screen we support, though when adjusting the center_y, you can use anywhere up to 3440px as the screen width, as that's the largest size screens we see in our analytics.
 
-`big_height` is actually optional at the moment, but `big_width` is not after launch, so it's best to include them both. Note also that these fields are commented out for now!
+`big_height` is actually optional at the moment, but `big_width` is not after launch, so it's best to include them both. Note also that these fields must be commented out for now!
 
 ## Adjustments
 
