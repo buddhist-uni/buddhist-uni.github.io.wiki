@@ -91,7 +91,7 @@ When you're ready to release the tag, make sure to add the images to the product
 
 ## Productionizing the images
 
-1. In [the `imgs` repository](https://github.com/buddhist-uni/imgs), add the illustration image **from Sirv** to [./tags/tags/](https://github.com/buddhist-uni/imgs/blob/main/tags/tags) in a separate branch **and** 
+1. Add the **illustration**s from Sirv to [the `imgs` repository](https://github.com/buddhist-uni/imgs) [./tags/tags/](https://github.com/buddhist-uni/imgs/blob/main/tags/tags) in a separate branch **and** 
 2. add the center values as `[x,y]` to [tags/image_metadata.json](https://github.com/buddhist-uni/imgs/blob/main/tags/image_metadata.json)
 3. Squash and merge these two changes to `imgs:master`.
 4. In [the `big_img` repo](https://github.com/buddhist-uni/big_imgs/), add the _big_ image file to [./banners/footers/](https://github.com/buddhist-uni/big_imgs/blob/main/banners/footers) in a new branch **with the same filename as the `image: `** (but not necessarily the same size, just use "big_size" fields) and then
