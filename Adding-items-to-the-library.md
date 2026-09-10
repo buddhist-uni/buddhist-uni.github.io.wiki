@@ -229,17 +229,19 @@ For most works, however, simply erase this line.
 
 The `course: ` field gets the slug of the _tag or _course that this piece of content primarily belongs to (i.e. the folder it's in in Google Drive).
 
-The `tags: ` list contains the _tags (or slugified keywords) that this work is also about.
+The `tags: ` list contains the _tags (or slugified keywords) that this work could also be used to introduce.
 
-For example, an article about monks in Thailand helping the poor might get `course: engaged` to mark it as primarily about "Engaged Buddhism" and `tags: [thai]` to show that it's also about "Thai Buddhism."
+For example, an article about monks in Thailand helping the poor might get `course: engaged` to mark it as primarily about "Engaged Buddhism" and `tags: [thai]` to show that it might also fit in an introduction to Thai Buddhism.
 
 Tags should primarily be _tag slugs from the tag ontology. See the tag ontology document for more details about all of our tags.
 
 A work should not usually be tagged with both a tag and that tag's immediate parent or sibling.
 For example, a work about `thai` Buddhism is obviously also about `theravada` and a work about `philosophy` is clearly also about right `view`. Just one of these neighboring tags will suffice.
-Similarly, wanting to tag a work with siblings (e.g. `east-asian` and `tantric`) is a good sign to consider the parent tag instead (in this case, `mahayana`? Maybe `mahayana-roots`?).  Consider whether this piece would fit in well in an undergraduate course introducing the topic you want to tag. If it's too simple, consider a high tag. If it's too advanced, consider a child tag.
+Similarly, wanting to tag a work with siblings (e.g. `east-asian` and `tantric`) is a good sign to consider the parent tag instead (in this case, `mahayana`? Maybe `mahayana-roots`?).
 
-You may occasionally add tags that aren't yet real slugs if the work is specifically about something not currently in the ontology (e.g. `networking`). Such keywords are still helpful for search and may help identify topics for future addition. When doing so, do keep in mind the slug naming conventions (e.g. `portugal` for the country, `portuguese` for Buddhism there, and `portuguese-language` for their linguagem).
+Do not simply spam tags. Be very thoughtful about what tags you include. Consider whether this piece would really fit in well in an undergraduate course introducing the topic you want to tag. For example, not everything that mentions art should be tagged with `art`. Only items that truly belong in an introductory art appreciation class should get `art`. Many pieces, that really only fit into one `course`, don't get any `tags` at all, and that's okay. It's better to have too few tags than too many. We're trying to be a carefully curated teaching library, not a comprehensive library.
+
+You may occasionally add tags that aren't yet real slugs if the work is specifically about something not currently in the ontology (e.g. `networking`). Such keywords help identify topics for future addition. When doing so, do keep in mind the slug naming conventions (e.g. `portugal` for the country, `portuguese` for Buddhism there, and `portuguese-language` for their linguagem).
 
 ### Year and Month
 
