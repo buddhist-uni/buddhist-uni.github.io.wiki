@@ -355,8 +355,8 @@ Crafting this prose is more art than science, but know that the first paragraph 
 If the pull quote is e.g. from the abstract and summarizes the work well, the prose description may be omitted.
 You may include multiple pull quotes as well if you're so inclined, and actually longer works, like books, often do deserve multiple pull quotes to illustrate the arc of the work.
 
-After the pull quotes, usually give a short description of the work, stating what it is, what it's about, and who it's recommended for.
-Just one long or two shorter sentences is usually enough.
+After the pull quotes, usually give a short description of the work, stating what it is, what it's about, who it's recommended for, and most importantly why they should care.
+Just one or two sentences is usually enough. In the summary, try to connect the work to the broad themes of the `course` and give an idea of what the reader should take away from it.
 
 Below these quote and summary / description paragraphs is the place to add miscellaneous notes, such as important context about the work's creation, links to closely related works or noteworthy responses, etc.
 Most works don't need such notes, but this is where to place them if needed.
