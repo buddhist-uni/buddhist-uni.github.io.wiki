@@ -28,10 +28,10 @@ These break down as follows:
 - Self-published books are "booklets"
 - Books with professional publishers are "monographs"
 - Self-published writings shorter than a book are called "essays"
-- **unless** they were published as _part_ of a book, in which case it's an "excerpt".
-- If a research paper was published in a journal or periodical, that's an "article"
+- A part of a single-author monograph is an "excerpt"
+- A work published in a journal or periodical is an "article"
 - If it was published in an edited volume, that's a "paper".
-- "Reference" is basically anything else.
+- "Reference" is basically anything else (websites, apps, tools, etc)
 
 Simple! 🙈
 
@@ -39,11 +39,11 @@ Simple! 🙈
 
 There are two kinds of strings in our files: **slugs** and **literals**.
 
-**Slugs** are all lowercase and don't contain spaces or special characters. They are used as filenames and as IDs for different files to refer to one another. For example, `course: tranquility-and-insight` [in a piece](https://github.com/buddhist-uni/buddhist-uni.github.io/blob/878a323a92ff8851630b56ebe4b8e1a3a579b0e1/_content/canon/mn128.md?plain=1#L7) will link that work to [the `/courses/tranquility-and-insight` course](https://github.com/buddhist-uni/buddhist-uni.github.io/blob/main/_courses/tranquility-and-insight.md). By convention, we don't put slugs in quotes to show that they aren't literal strings but are rather references to other "database" objects.
+**Slugs** are all lowercase [a-z0-9] and don't contain spaces or special characters. They are used as filenames and as IDs for different files to refer to one another. For example, `course: tranquility-and-insight` [in a piece](https://github.com/buddhist-uni/buddhist-uni.github.io/blob/878a323a92ff8851630b56ebe4b8e1a3a579b0e1/_content/canon/mn128.md?plain=1#L7) will link that work to [the `/courses/tranquility-and-insight` course](https://github.com/buddhist-uni/buddhist-uni.github.io/blob/main/_courses/tranquility-and-insight.md). By convention, we don't put slugs in quotes to show that they aren't literal strings but are rather references to other "database" objects.
 
 **Literal strings**, by contrast, are wrapped in `"` quote marks and will be displayed or used exactly as written. For example, `editor: "Anna Wintour"` will display her name exactly like that in the work's bibliographic information.
 
-Note: Numbers are also never put in quotes. For example, `minutes: 5`
+Note: Numbers in frontmatter fields are also never put in quotes. For example, `minutes: 5`. But ranges are. For example, `pages: "5--9"`
 
 ## The Filename
 
@@ -52,16 +52,16 @@ The filename is important as Jekyll will use the name to generate the URL for th
 
 Library item filenames should be a slug in the form: `work-title_author.md`. The entire filename must **not** contain spaces, apostrophes, quotes, uppercase letters or unicode characters. It must be entirely lowercase with hyphens and contain at most one underscore.
 
-- The `work-title` portion should usually not start with `a-` or `the-`
-- The author's names should come after an underscore, in last(-first) format
+- The `work-title` portion should usually not start with stop words like `a-` or `the-`
+- The author's names should come after an underscore, in `last` or `last-first` format
 - Works with two authors should just list their last names `last1-last2`
-- `-et-al` can be added for works with many authors
-- authors with entries in the [`_authors`](https://github.com/buddhist-uni/buddhist-uni.github.io/tree/main/_authors) folder should use that slug instead of their full name (e.g. just `some-title_appleton.md` instead of `some-title_appleton-naomi.md`)
-- It must end in `.md` to show Jekyll that it is a markdown file.
+- `-et-al` can be added at the end for works with more than two authors
+- authors with entries in the [`_authors`](https://github.com/buddhist-uni/buddhist-uni.github.io/tree/main/_authors) folder should use that author slug (e.g. just `some-title_appleton.md` instead of `some-title_appleton-naomi.md`)
+- The file name must end in `.md` to tell Jekyll that this is a markdown file.
 
 ## The template
 
-Whenever I make a new entry, I first paste this template as the body of the new file:
+Whenever I make a new entry, I first use this template as the body of the new file:
 
 ```markdown
 ---
@@ -106,8 +106,9 @@ Description
 ```
 
 Don't worry!
-You won't need to fill in most of these.
+You won't need to fill in most of these fields!
 Having a template just means that you won't accidentally forget or mistype a field.
+You should remove any fields this work doesn't need.
 
 Let's go through this template one line at a time to understand it.
 
@@ -117,7 +118,7 @@ The first line contains exactly three hyphens.
 
 This tells Jekyll that what follows is Yaml-formatted [frontmatter data](https://jekyllrb.com/docs/front-matter/).
 
-See [this guide](https://www.cloudbees.com/blog/yaml-tutorial-everything-you-need-get-started) for more information about Yaml [syntax](https://yaml.org/spec/1.1/).
+If you aren't familiar, see [this guide](https://www.cloudbees.com/blog/yaml-tutorial-everything-you-need-get-started) for more information about Yaml [syntax](https://yaml.org/spec/1.1/).
 
 ### Title
 
@@ -143,12 +144,12 @@ title: "What is the \"Best\" Meditation Technique?"
 This is a yaml list of author objects.
 
 An author object is either:
-1. A quoted string containing the full name of the author (e.g. `"Mark Twain"`)
-2. The slug of an `_author/` (e.g. `bodhi` for Bhikkhu Bodhi)
+1. A quoted string containing the name of the author (e.g. `"J. R. R. Tolkien"`)
+2. The slug of an `_author/` file (e.g. `bodhi` for Bhikkhu Bodhi)
 
 To check if an author already has an entry, check [the authors list](https://buddhistuniversity.net/authors/) on the site. Their name will link to e.g. `https://buddhistuniversity.net/authors/bodhi`: the last part of that URL will be the author's slug.
 
-If there are more than five authors, you can add ` and others` to the end of the fourth author, for example:
+If there are more than five authors, add ` and others` to the end of the fourth author, for example:
 
 ```yaml
 authors:
@@ -160,14 +161,14 @@ authors:
 
 Initials in names should end in a dot and a space (e.g. `"P. F. Chang"`) and non-slugified names should use capital letters UNLESS the author explicitly prefers otherwise (e.g. `"ee cummings"` or `"bell hooks"`).
 
-If the work is a sutta, for example, you may erase this field entirely and just fill in `translator: ` instead (see below).
+If the work has no auther (a sutta, for example), erase the authors field entirely and just fill in e.g. `translator: ` or `editor: ` instead as appropriate.
 
 ### Subcat
 
 This field can be one of the following values:
 thesis, poetry, podcast, music, film, course, or fiction.
 
-If none of those is applicable, this field may be erased.
+If none of those is applicable, this field should not be included.
 
 ### Editor and Translator
 
@@ -177,86 +178,92 @@ If there are multiple editors, put them into one long string separated by " and 
 
 ### external_url
 
-This is the main link to the item.
+This is the main link to where to find the item online.
 
-The link must be to the actual item itself and not to e.g. a review.
-It should link to the best version, even if that's not the e.g. publisher's.
+The external_url link must be:
+  - to the actual item itself, not to e.g. a review or another library's metadata page about the item
+  - https
+  - freely accessible to the general public (not paywalled)
+  - not to a known piracy website (scribd, annas-archive, oceanofpdf, etc)
 
-If a url points directly to a PDF file (which is encouraged!), the link _must_ begin with `https://` as Chrome no longer supports downloading PDFs from insecure URLs.
+It should link to the best available version, even if that's not the publisher's own.
+Academia.edu links should only be used if there's nothing better.
 
 Note that links to Google Drive don't go here. They have a dedicated field below.
+
+If the work is a closed-access monograph, unavailable for free online, this field should be excluded.
+Other categories (such as `articles`), should almost always be freely available somewhere online
+because I had to have gotten it from somewhere! 
 
 ### source_url
 
 The canonical url (e.g. from the original publisher or author) may be undesirable if it's a redirect (such as a DOI), a confusing webpage, a low-quality PDF, grouped together with other content, served only over http, etc.
 
-In such cases, the canonical url (or similar) may be put here in "source_url" and a better url should be placed in external_url if one is available.
+In such cases, the canonical url (or similar) should be put in "source_url" and the better url should be placed in external_url if one is available.
 
-These URLs will be checked monthly to ensure that they are still live and will be updated as needed.
+If you find a third URL for the item, you may put that in `alternate_url: `
 
 ### Drive Links
 
 This field is a list of Google Drive links to the item in question.
 
-Usually there will only be one link (to a PDF), but the list allows for multiple links if the work is available in multiple `formats` (see below).
+Usually there will only be one link (to the provided PDF), but the list format allows for multiple links if the work is available in multiple `formats` (see below).
 
 ### File Links
 
-If the file is hosted directly by OBU, its file handles will appear here.
+If the file is hosted directly by OBU, its file handle will appear here.
 
 ### Formats
 
 This array tells the formats of the Drive and file links above.
 By default, this is `formats: [mp3]` for `av` works and `formats: [pdf, epub]` for everything else.
 
-Erase this template line if you're okay with the defaults.
+Erase this template line if you're okay with the defaults. Note that if the formats list is longer than the drive_links list, the additional formats are ignored.  So if you have a single pdf link, the default `formats` list is fine, and the field can safely be excluded.
 
 ### Status
 
-Works of especially high quality which you thoroughly enjoyed and enthusiastically recommend should get `status: featured`.
-For most works, however, you will simply erase this line.
-
-For more information about what this flag does and how to determine when to use it, see the [collection policy](https://buddhistuniversity.net/COLLECTION_POLICY/) document.
+Works of especially high quality which you thoroughly enjoyed and highly recommend to anyone interested in the given topic, such works should get `status: featured`.
+For most works, however, simply erase this line.
 
 ### Course and Tags
 
 The `course: ` field gets the slug of the _tag or _course that this piece of content primarily belongs to (i.e. the folder it's in in Google Drive).
 
-The `tags: ` list contains the _tags (or slugified keywords) that this work is also related to.
+The `tags: ` list contains the _tags (or slugified keywords) that this work is also about.
 
 For example, an article about monks in Thailand helping the poor might get `course: engaged` to mark it as primarily about "Engaged Buddhism" and `tags: [thai]` to show that it's also about "Thai Buddhism."
 
-Tags should primarily be _tag slugs from [**the tag ontology**](https://buddhistuniversity.net/tag-ontology).
+Tags should primarily be _tag slugs from the tag ontology. See the tag ontology document for more details about all of our tags.
 
 A work should not usually be tagged with both a tag and that tag's immediate parent or sibling.
-For example, a work about `thai` Buddhism is obviously also about `theravada` and a work about `philosophy` is clearly also about right `view`. Just one of these tags will suffice.
-Similarly, wanting to tag a work with siblings (e.g. `chan` and `tantric`) is a good sign to consider a broader tag instead (in this case, perhaps `mahayana-roots`?).
+For example, a work about `thai` Buddhism is obviously also about `theravada` and a work about `philosophy` is clearly also about right `view`. Just one of these neighboring tags will suffice.
+Similarly, wanting to tag a work with siblings (e.g. `east-asian` and `tantric`) is a good sign to consider the parent tag instead (in this case, `mahayana`? Maybe `mahayana-roots`?).  Consider whether this piece would fit in well in an undergraduate course introducing the topic you want to tag. If it's too simple, consider a high tag. If it's too advanced, consider a child tag.
 
-You may add tags that aren't slugs if the work is specifically about something not currently in the ontology (e.g. `avijja`). Such keywords are still helpful for search and may help identify topics for future addition.
+You may occasionally add tags that aren't yet real slugs if the work is specifically about something not currently in the ontology (e.g. `networking`). Such keywords are still helpful for search and may help identify topics for future addition. When doing so, do keep in mind the slug naming conventions (e.g. `portugal` for the country, `portuguese` for Buddhism there, and `portuguese-language` for their linguagem).
 
 ### Year and Month
 
-When the work was first published, approximately.
+When the work was **first** published, approximately.
 
 The year (e.g. `year: 2013`) is **required for all** items.
-If it's unknown, make an educated guess and add a comment explaining what you know, for example:
+If it's unknown, make an educated guess and add a yaml comment explaining what you know, for example:
 ```yaml
 year: 1999 # sometime 1995–2003
 ```
 
-Month is the first three letters of the month name in lower case, e.g. `month: sep` if known. This field is not required.
+Month is the first three letters of the month name in lower case, e.g. `month: sep` if known. This field is not required if the month is unknown.
 
 ### OLID
 
-This is an [OpenLibrary](https://openlibrary.org/) ID.
+This is an [OpenLibrary](https://openlibrary.org/) Edition ID.
 
 We use the OpenLibrary [API](https://openlibrary.org/dev/docs/api/covers) for monograph covers.
-If you're adding a new book and want it to have a pretty picture of the cover, find (or add) the book on [OpenLibrary](https://openlibrary.org/search) and upload a snazzy cover image for it there.
-Then simply copy and paste the OLID to this field and the cover will magically appear on the site. 🪄
+If you're adding a new book and want it to have a pretty picture of the cover, find (or add, if you can) the book on [OpenLibrary](https://openlibrary.org/search).
+Copy and paste the OLID for the edition with the nicest cover to this field and the cover will magically appear on the site. 🪄
 
 ### OCLC
 
-This is the [WorldCat](https://www.worldcat.org/) identifier, added for copyrighted monographs.
+This is the [WorldCat](https://www.worldcat.org/) identifier, used specifically for copyrighted monographs so that we can give the user a WorldCat link instead of an `external_url`.
 
 ### Journal
 
@@ -264,9 +271,8 @@ The periodical that an article was published in.
 
 This field is used if and only if the item is an `article`.
 
-Journal can be a [_journals](https://github.com/buddhist-uni/buddhist-uni.github.io/tree/main/_journals) slug (`journal: jjrs`) or a string (`journal: "Good Housekeeping"`).
-
-See [the full list of journals on the site](https://buddhistuniversity.net/journals/) to check if a journal has a full entry already or not. These links will have the journal slug at the end.
+Journal can be a [_journals](https://github.com/buddhist-uni/buddhist-uni.github.io/tree/main/_journals) slug (e.g. `journal: jjrs`) or a string (e.g. `journal: "Good Housekeeping"`) if the journal isn't in the _journals folder.
+See [the full list of journals on the site](https://buddhistuniversity.net/journals/) to check if a journal has an entry or not. The links on that page will have the journal slug at the end of their href.
 
 ### Publisher and Address
 
@@ -275,13 +281,13 @@ The company or organization which published a work.
 Required for monographs, it must be absent from booklets and is optional for all other categories.
 
 Publisher can be a slug (`bps`) or a string (`"Acme Corp"`).
-See [the `_publishers` folder](https://github.com/buddhist-uni/buddhist-uni.github.io/tree/main/_publishers) or [the list of publishers on the site](https://buddhistuniversity.net/publishers/) for the list of possible slugs.
+See [the `_publishers` folder](https://github.com/buddhist-uni/buddhist-uni.github.io/tree/main/_publishers) or [the list of publishers on the site](https://buddhistuniversity.net/publishers/) for the list of possible publisher slugs.
 
 If a publisher is specified, you may also want to provide an "address" which is simply the city or country where a work was published, e.g. `address: "New York"` This field is optional and may be omitted if unknown.
 
 ### Volume
 
-If you know the volume number for the journal issue, supply it here.
+If you know the volume number for the journal issue, supply it here. Volume must always be a number, in keeping with the bibtex format.
 
 ### Series
 
@@ -289,11 +295,15 @@ This is a slug to a `_series` object, used to tie N, numbered items together.
 
 First, create a `_series/` file for the series as a whole, then add all the items in that series, setting `series: my-new-series`
 
+`series` is not used for e.g. The Pacific World Journal's "New Series".  (In that case specifically, I use `volume: 2`)
+
 ### Number
 
 This is either the number in the series or the number in the volume.
 
 This field is required if `series` is present, optional otherwise.
+
+This field must always be a positive integer if it's included.
 
 ### Book
 
@@ -339,24 +349,14 @@ recommended for people interested in
 some particular question.
 ```
 
-Crafting this prose is more art than science, but know that the first paragraph will get featured independently on the tag pages.
-If the pull quote is e.g. from the abstract and summarizes the work well, the prose description may be omitted and you can include multiple pull quotes as well if so inclined.
+Crafting this prose is more art than science, but know that the first paragraph will get featured on the tag pages.
+If the pull quote is e.g. from the abstract and summarizes the work well, the prose description may be omitted.
+You may include multiple pull quotes as well if you're so inclined, and actually longer works, like books, often do deserve multiple pull quotes to illustrate the arc of the work.
 
-Below these paragraphs is the place to add miscellaneous notes, such as links to additional information, related works, critical responses, necessary context, etc.
+After the pull quotes, usually give a short description of the work, stating what it is, what it's about, and who it's recommended for.
+Just one long or two shorter sentences is usually enough.
 
-This markdown is processed into HTML by Kramdown so for formatting questions, see [their documentation](https://kramdown.gettalong.org/quickref.html).
+Below these quote and summary / description paragraphs is the place to add miscellaneous notes, such as important context about the work's creation, links to closely related works or noteworthy responses, etc.
+Most works don't need such notes, but this is where to place them if needed.
 
-## A Shortcut
-
-If the item you're adding is an academic article, there's a good chance it's in the OpenAlex Database.
-To search for it there and automatically draft a preliminary OBU entry from their data, run:
-
-```bash
-python3 scripts/openaleximporter.py
-```
-
-But note that this is just a draft and will require you to fill in any missing or incorrect information.
-
-## Finishing Up
-
-Once you're satisfied with your new addition(s), put up a [Pull Request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request) and Khemarato Bhikkhu will review it!
+This markdown is processed into HTML by Kramdown. If you're unfamiliar, [here is their documentation](https://kramdown.gettalong.org/quickref.html).
