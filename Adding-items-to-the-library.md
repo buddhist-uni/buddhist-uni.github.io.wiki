@@ -53,9 +53,9 @@ The filename is important as Jekyll will use the name to generate the URL for th
 Library item filenames should be a slug in the form: `work-title_author.md`. The entire filename must **not** contain spaces, apostrophes, quotes, uppercase letters or unicode characters. It must be entirely lowercase with hyphens and contain at most one underscore.
 
 - The `work-title` portion should usually not start with stop words like `a-` or `the-`
-- The author's names should come after an underscore, in `last` or `last-first` format
+- The author's name should come after an underscore, in `last-first` format
 - Works with two authors should just list their last names `last1-last2`
-- `-et-al` can be added at the end for works with more than two authors
+- `-et-al` should be added at the end for works with more than two authors: `last1-last2-et-al`
 - authors with entries in the [`_authors`](https://github.com/buddhist-uni/buddhist-uni.github.io/tree/main/_authors) folder should use that author slug (e.g. just `some-title_appleton.md` instead of `some-title_appleton-naomi.md`)
 - The file name must end in `.md` to tell Jekyll that this is a markdown file.
 
