@@ -28,18 +28,18 @@ These break down as follows:
 - Self-published books are "booklets"
 - Books with professional publishers are "monographs"
 - Self-published writings shorter than a book are called "essays"
-- A part of a single-author monograph is an "excerpt"
+- A part of a single-author book is an "excerpt"
 - A work published in a journal or periodical is an "article"
 - If it was published in an edited volume, that's a "paper".
 - "Reference" is basically anything else (websites, apps, tools, etc)
 
-Simple! 🙈
+Simple! 😁 
 
 ## String Types
 
 There are two kinds of strings in our files: **slugs** and **literals**.
 
-**Slugs** are all lowercase [a-z0-9] and don't contain spaces or special characters. They are used as filenames and as IDs for different files to refer to one another. For example, `course: tranquility-and-insight` [in a piece](https://github.com/buddhist-uni/buddhist-uni.github.io/blob/878a323a92ff8851630b56ebe4b8e1a3a579b0e1/_content/canon/mn128.md?plain=1#L7) will link that work to [the `/courses/tranquility-and-insight` course](https://github.com/buddhist-uni/buddhist-uni.github.io/blob/main/_courses/tranquility-and-insight.md). By convention, we don't put slugs in quotes to show that they aren't literal strings but are rather references to other "database" objects.
+**Slugs** are all lowercase [a-z0-9-]+ and don't contain spaces or special characters. They are used as filenames and as IDs for different files to refer to one another. For example, `course: tranquility-and-insight` [in a piece](https://github.com/buddhist-uni/buddhist-uni.github.io/blob/878a323a92ff8851630b56ebe4b8e1a3a579b0e1/_content/canon/mn128.md?plain=1#L7) will link that work to [the `/courses/tranquility-and-insight` course](https://github.com/buddhist-uni/buddhist-uni.github.io/blob/main/_courses/tranquility-and-insight.md). By convention, we don't put slugs in quotes to show that they aren't literal strings but are rather references to other "database" objects.
 
 **Literal strings**, by contrast, are wrapped in `"` quote marks and will be displayed or used exactly as written. For example, `editor: "Anna Wintour"` will display her name exactly like that in the work's bibliographic information.
 
@@ -351,14 +351,19 @@ recommended for people interested in
 some particular question.
 ```
 
-Crafting this prose is more art than science, but know that the first paragraph will get featured on the tag pages.
+Crafting this prose is more art than science, but know that the first paragraph will get featured on the tag pages, so should be intriguing and gesture pithily towards the main question/topic/thesis of the work.
+
+You may include multiple pull quotes if you're so inclined. Longer works, like books, or meandering essays often do deserve multiple pull quotes to illustrate the arc of the work.
+
+After the pull quotes, usually give a short description of the work.
 If the pull quote is e.g. from the abstract and summarizes the work well, the prose description may be omitted.
-You may include multiple pull quotes as well if you're so inclined, and actually longer works, like books, often do deserve multiple pull quotes to illustrate the arc of the work.
+Your description of the work should be one or two sentences and should primarily describe what you hope the student will take away from reading this.
+It should say what the work is about and why the reader should care.
 
-After the pull quotes, usually give a short description of the work, stating what it is, what it's about, who it's recommended for, and most importantly why they should care.
-Just one or two sentences is usually enough. In the summary, try to connect the work to the broad themes of the `course` and give an idea of what the reader should take away from it.
+Because the `tags` are a controlled vocabulary and are used conservatively, your description is also the place to make sure you mention any important keywords you'd like patrons of our library to be able to search for.
+After drafting your description, take a moment to reread it and the tags and if there are any important keywords or names missing, see if there's a natural (not forced!) way to include those in your description.
 
-Below these quote and summary / description paragraphs is the place to add miscellaneous notes, such as important context about the work's creation, links to closely related works or noteworthy responses, etc.
-Most works don't need such notes, but this is where to place them if needed.
+Below these quote and summary / description paragraphs is the place to add miscellaneous notes, such as important context about the work's creation or reception, links to closely related works or noteworthy responses, your personal reflections on the work, any significant mistakes you spotted in the work, etc.
+Most works don't need such notes, but this is where to place them if you have them.
 
-This markdown is processed into HTML by Kramdown. If you're unfamiliar, [here is their documentation](https://kramdown.gettalong.org/quickref.html).
+This markdown is processed into HTML by Kramdown. If you're unfamiliar, [here is the syntax documentation](https://kramdown.gettalong.org/quickref.html).
