@@ -344,26 +344,42 @@ The typical item in the library starts with a catchy pull quote from the work an
 
 ```markdown
 > It was the best of times,
-> it was the worst of times...
+it was the worst of times...
 
-A book about some specific topic
-recommended for people interested in
-some particular question.
+> The central argument I'm making in this article is that to understand these phenomena we have to see them as emerging from that history.
+
+In this article about describing the topic in a different way than above,
+the author answers this import question the reader has probably had before.
+In taking the examples she does, the author demonstrates how the phenomenon in question works 
+and why we should see the effects today as the results of those causes.
+
+I recommend skipping section 2, as she makes some significant errors there and it isn't necessary for understanding her larger point.
 ```
 
-Crafting this prose is more art than science, but know that the first paragraph will get featured on the tag pages, so should be intriguing and gesture pithily towards the main question/topic/thesis of the work.
+Crafting this markdown is more art than science, but know that only the first paragraph will get featured on the tag pages and the whole thing will be visible on the content permalink pages.
+The first paragraph should thus be intriguing and gesture pithily towards the main question/topic/thesis of the work.
 
-You may include multiple pull quotes if you're so inclined. Longer works, like books, or meandering essays often do deserve multiple pull quotes to illustrate the arc of the work.
+You may include multiple pull quotes if you're so inclined.
+Longer works or meandering essays about multiple things especially deserve multiple pull quotes to illustrate the arc of the work.
+It's easier for me in review to remove unnecessary quotes than it is to add them, so err on the side of including multiple quotes if you feel they are all good.
 
 After the pull quotes, usually give a short description of the work.
-If the pull quote is e.g. from the abstract and summarizes the work well, the prose description may be omitted.
-Your description of the work should be one or two sentences and should primarily describe what you hope the student will take away from reading this.
-It should say what the work is about and why the reader should care.
+If the pull quotes contain e.g. the thesis statement from the abstract and it summarizes the work well, the prose description may be omitted.
 
-Because the `tags` are a controlled vocabulary and are used conservatively, your description is also the place to make sure you mention any important keywords you'd like patrons of our library to be able to search for.
-After drafting your description, take a moment to reread it and the tags and if there are any important keywords or names missing, see if there's a natural (not forced!) way to include those in your description.
+Your description of the work should be one or two sentences and should primarily describe what you hope the student will take away from reading this work.
+It should state clearly what the work is, what it's about, and make it clear why the reader should care.
 
-Below these quote and summary / description paragraphs is the place to add miscellaneous notes, such as important context about the work's creation or reception, links to closely related works or noteworthy responses, your personal reflections on the work, any significant mistakes you spotted in the work, etc.
+Because the `tags` are a controlled vocabulary and are used conservatively, your description is also the place for putting keywords.
+After drafting your description, take a moment to reread it along with the tags and if there are any important keywords or names or concepts from the work missing,
+see if there's a natural way to include those additional keywords into your description.
+Err on the side of readability, but do strive for search optimization also
+
+Below the quotes and summary / description paragraph is the place to add miscellaneous notes, such as important context about the work's creation or reception, links to closely related works or noteworthy responses, your personal reflections on the work, any significant mistakes you spotted in the work, any suggestions for how to teach with this work, etc.
 Most works don't need such notes, but this is where to place them if you have them.
 
-This markdown is processed into HTML by Kramdown. If you're unfamiliar, [here is the syntax documentation](https://kramdown.gettalong.org/quickref.html).
+This markdown is processed into HTML by Kramdown.
+If you're unfamiliar, [here is their syntax documentation](https://kramdown.gettalong.org/quickref.html).
+Because single newlines are treated the same as spaces by Kramdown,
+you can add a single newline at the end of each sentence or long clause
+to make the markdown source easier to read
+and easier for git to track.
