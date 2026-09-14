@@ -139,6 +139,8 @@ title: "What is the \"Best\" Meditation Technique?"
 
 (OR use Unicode `“fancy”` quotes, which don't need to be escaped)
 
+Always use a colon `:` for subtitles, never a dash.
+
 ### Authors
 
 This is a yaml list of author objects.
@@ -317,7 +319,7 @@ This field must always be a positive integer if it's included.
 
 Either a page count or a page range.
 
-If this is a journal article or book excerpt, specify the page range in the format `pages: "5--24"`.
+If this is a journal article or book excerpt, specify the page range in the format `pages: "5--24"` (yes, with two hyphens `--`).
 
 For other written works, specify the number of ~A4-sized pages it would take to print the work.
 For example, a 100-page, A5-sized booklet should have `pages: 50`
