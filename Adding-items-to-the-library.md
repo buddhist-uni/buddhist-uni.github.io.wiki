@@ -291,7 +291,7 @@ If a publisher is specified, you may also want to provide an "address" which is 
 
 ### Volume
 
-If you know the volume number for the journal issue, supply it here. Volume must always be a number, in keeping with the bibtex format.
+If you know the volume number for the journal issue, supply it here. Volume must always be a number, never a name or Roman Numeral or any other string, in keeping with the bibtex format.
 
 ### Series
 
