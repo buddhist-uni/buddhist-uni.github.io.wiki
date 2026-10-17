@@ -282,12 +282,12 @@ See [the full list of journals on the site](https://buddhistuniversity.net/journ
 
 The company or organization which published a work.
 
-Required for monographs, it must be absent from booklets and is optional for all other categories.
+Required for monographs, it must be absent from booklets. For papers, it must be included if using `booktitle` and must not be included if using a `from_book` link to a monograph slug (in which case, the publisher will be pulled from the monograph's entry).  The publisher field is optional for the other categories, but should be included where it makes sense.
 
 Publisher can be a slug (`bps`) or a string (`"Acme Corp"`).
 See [the `_publishers` folder](https://github.com/buddhist-uni/buddhist-uni.github.io/tree/main/_publishers) or [the list of publishers on the site](https://buddhistuniversity.net/publishers/) for the list of possible publisher slugs.
 
-If a publisher is specified, you may also want to provide an "address" which is simply the city or country where a work was published, e.g. `address: "New York"` This field is optional and may be omitted if unknown.
+If a publisher is specified as a string, you should also provide an "address" which is simply the city or country where a work was published, e.g. `address: "New York"` The address field may be omitted, though, if unknown.
 
 ### Volume
 
