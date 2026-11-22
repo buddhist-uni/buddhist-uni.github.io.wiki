@@ -385,3 +385,5 @@ Because single newlines are treated the same as spaces by Kramdown,
 you can add a single newline at the end of each sentence or long clause
 to make the markdown source easier to read
 and easier for git to track.
+
+OBU house style is to include pinyin tone marks in our Chinese transliterations. For Thai, use the Paiboon transliteration style. For all such languages (Burmese, etc) with non-Roman characters, include the traditional characters where possible for our multi-lingual patrons to read and search.
