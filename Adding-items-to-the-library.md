@@ -359,11 +359,14 @@ I recommend skipping section 2, as she makes some significant errors there and i
 ```
 
 Crafting this markdown is more art than science, but know that only the first paragraph will get featured on the tag pages and the whole thing will be visible on the content permalink pages.
-The first paragraph should thus be intriguing and gesture pithily towards the main question/topic/thesis of the work.
+The first paragraph should thus be intriguing and gesture pithily towards the main point of the work.
+Keep lead pull quotes tight—ideally 2–3 sentences (around 50 words) so they read cleanly on tag pages.
+Feel free to trim verbal filler, repetition, and tangents aggressively with `[…]` to bridge straight from setup to punchline.
+Favor quotes that capture a vivid, concrete "aha!" moment of insight or example or a surprising connection over dry thesis statements or summaries.
 
-You may include multiple pull quotes if you're so inclined.
-Longer works or meandering essays about multiple things especially deserve multiple pull quotes to illustrate the arc of the work.
-It's easier for me in review to remove unnecessary quotes than it is to add them, so err on the side of including multiple quotes if you feel they are all good.
+You should include multiple such pull quotes if you find them.
+Longer works or meandering essays about multiple topics especially deserve multiple pull quotes to illustrate the arc of the work.
+It's easier to remove extra quotes than to find and add new ones, so err on the side of including too many in your first draft and let me trim in review.
 
 After the pull quotes, usually give a short description of the work.
 If the pull quotes contain e.g. the thesis statement from the abstract and it summarizes the work well, the prose description may be omitted.
