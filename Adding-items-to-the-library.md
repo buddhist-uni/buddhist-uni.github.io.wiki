@@ -243,7 +243,7 @@ Similarly, wanting to tag a work with siblings (e.g. `east-asian` and `tantric`)
 
 Do not simply spam tags. Be very thoughtful about what tags you include. Consider whether this piece would really fit in well in an undergraduate course introducing the topic you want to tag. For example, not everything that mentions art should be tagged with `art`. Only items that truly belong in an introductory art appreciation class should get `art`. Many pieces, that really only fit into one `course`, don't get any `tags` at all, and that's okay. It's better to have too few tags than too many. We're trying to be a carefully curated teaching library, not a comprehensive library.
 
-You may occasionally add tags that aren't yet real slugs if the work is specifically about something not currently in the ontology (e.g. `networking`). Such keywords help identify topics for future addition. When doing so, do keep in mind the slug naming conventions (e.g. `portugal` for the country, `portuguese` for Buddhism there, and `portuguese-language` for their linguagem).
+You may occasionally add tags that aren't yet real slugs if the work is specifically about something not currently in the ontology (e.g. `networking`). Such keywords help identify topics for future addition. When doing so, do keep in mind the slug naming conventions (e.g. `portugal` for the country, `portuguese` for Buddhism there, and `portuguese-language` for their _linguagem_).
 
 ### Year and Month
 
@@ -348,7 +348,7 @@ The typical item in the library starts with a catchy pull quote from the work an
 > It was the best of times,
 it was the worst of times...
 
-> The central argument I'm making in this article is that to understand these phenomena we have to see them as emerging from that history.
+> The central argument I'm making in this article is that to understand these phenomena we have to see them as emerging from that particular history.
 
 In this article about describing the topic in a different way than above,
 the author answers this import question the reader has probably had before.
@@ -359,10 +359,12 @@ I recommend skipping section 2, as she makes some significant errors there and i
 ```
 
 Crafting this markdown is more art than science, but know that only the first paragraph will get featured on the tag pages and the whole thing will be visible on the content permalink pages.
-The first paragraph should thus be intriguing and gesture pithily towards the main point of the work.
-Keep lead pull quotes tight—ideally 2–3 sentences (around 50 words) so they read cleanly on tag pages.
+The first paragraph should thus be intriguing and gesture pithily towards the main theme of the work.
+Keep lead pull quotes tight—ideally 1–3 sentences (around 50 words) so they read cleanly on tag pages.
 Feel free to trim verbal filler, repetition, and tangents aggressively with `[…]` to bridge straight from setup to punchline.
-Favor quotes that capture a vivid, concrete "aha!" moment of insight or example or a surprising connection over dry thesis statements or summaries.
+No need for ellipsis if trimming out parentheticals.
+
+Favor quotes that capture a vivid, concrete "aha!" moment of insight or example or a surprising connection over dry summaries or "In this article, I will..."s.
 
 You should include multiple such pull quotes if you find them.
 Longer works or meandering essays about multiple topics especially deserve multiple pull quotes to illustrate the arc of the work.
@@ -371,13 +373,20 @@ It's easier to remove extra quotes than to find and add new ones, so err on the 
 After the pull quotes, usually give a short description of the work.
 If the pull quotes contain e.g. the thesis statement from the abstract and it summarizes the work well, the prose description may be omitted.
 
-Your description of the work should be one or two sentences and should primarily describe what you hope the student will take away from reading this work.
+Your description of the work should be one or two sentences and should primarily describe what you hope a student will take away from reading this work.
 It should state clearly what the work is, what it's about, and make it clear why the reader should care.
 
+OBU voice is a colleague casually but thoughtfully giving their honest review of the work to e.g. an educator wondering whether to assign it in their course or an undergraduate wondering if they should read it for their thesis.
+
+The description should not read like publisher jacket copy.
+Avoid marketing hype ("groundbreaking," "magisterial," etc) unless genuinely warranted.
+Avoid blurb clichés people wouldn't actually use such as "tracing," etc.
+State plainly what the work does, what kind of student or course it's suited for (e.g., accessible intro vs. jargon-heavy specialist study), and any notable caveats, limitations, or creative uses for the work in the classroom if any.
+
 Because the `tags` are a controlled vocabulary and are used conservatively, your description is also the place for putting keywords.
-After drafting your description, take a moment to reread it along with the tags and if there are any important keywords or names or concepts from the work missing,
-see if there's a natural way to include those additional keywords into your description.
-Err on the side of readability, but do strive for search optimization also
+After drafting your description, take a moment to reread it along with the tags and if there are any important keywords or names or concepts or synonyms missing that the work is about,
+see if there's a natural way to include those additional search terms into your description.
+Err on the side of readability, though, and only add keywords if someone searching that keyword would be happy to discover this piece (i.e. there's no need to add historical figures that the work only mentions in passing).
 
 Below the quotes and summary / description paragraph is the place to add miscellaneous notes, such as important context about the work's creation or reception, links to closely related works or noteworthy responses, your personal reflections on the work, any significant mistakes you spotted in the work, any suggestions for how to teach with this work, etc.
 Most works don't need such notes, but this is where to place them if you have them.
