@@ -383,7 +383,7 @@ Avoid marketing hype ("groundbreaking," "magisterial," etc) and blurb clichés (
 Because the `tags` are a controlled vocabulary and are used conservatively, your description is also the place for putting keywords.
 After drafting your description, take a moment to reread it along with the tags and if there are any important keywords or names or concepts or synonyms missing that the work is primarily about,
 see if there's a natural way to include those additional search terms into your description.
-There's no need to work in evey historical figure that the work mentions in passing!
+There's no need to work in every historical figure that the work mentions in passing!
 Err on the side of readability and only add keywords if someone searching for that keyword would be happy to discover this piece.
 
 Below the quotes and summary / description paragraph is the place to add miscellaneous notes, such as important context about the work's creation or reception, links to closely related works or noteworthy responses, your personal reflections on the work, any notable caveats, limitations, or significant mistakes you spotted in the work, any suggestions for creative uses of the work in the classroom, etc.
