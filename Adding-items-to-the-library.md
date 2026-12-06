@@ -362,9 +362,9 @@ Crafting this markdown is more art than science, but know that only the first pa
 The first paragraph should thus be intriguing and gesture pithily towards the main theme of the work.
 Keep lead pull quotes tight—ideally 1–3 sentences (around 50 words) so they read cleanly on tag pages.
 Feel free to trim verbal filler, repetition, and tangents aggressively with `[…]` to bridge straight from setup to punchline.
-No need for ellipsis if trimming out parentheticals.
+No need for ellipsis for trimmed out parentheticals.
 
-Favor quotes that capture a vivid, concrete "aha!" moment of insight or example or a surprising connection over dry summaries or "In this article, I will..."s.
+Favor quotes that capture a vivid, concrete "aha!" moment of insight or an example or a surprising connection over dry summaries or "In this article, I will..."s.
 
 You should include multiple such pull quotes if you find them.
 Longer works or meandering essays about multiple topics especially deserve multiple pull quotes to illustrate the arc of the work.
@@ -376,20 +376,18 @@ If the pull quotes contain e.g. the thesis statement from the abstract and it su
 Your description of the work should be one or two sentences and should primarily describe what you hope a student will take away from reading this work.
 It should state clearly what the work is, what it's about, and make it clear why the reader should care.
 
-OBU voice is a colleague casually but thoughtfully giving their honest review of the work to e.g. an educator wondering whether to assign it in their course or an undergraduate wondering if they should read it for their thesis.
-
+OBU voice is an educational colleague casually giving their honest, thoughtful review of the work to e.g. an educator wondering whether to assign it in one of their courses or an undergraduate wondering if they should read it for their thesis.
 The description should not read like publisher jacket copy.
-Avoid marketing hype ("groundbreaking," "magisterial," etc) unless genuinely warranted.
-Avoid blurb clichés people wouldn't actually use such as "tracing," etc.
-State plainly what the work does, what kind of student or course it's suited for (e.g., accessible intro vs. jargon-heavy specialist study), and any notable caveats, limitations, or creative uses for the work in the classroom if any.
+Avoid marketing hype ("groundbreaking," "magisterial," etc) and blurb clichés ("tracing," "illuminating," etc) unless natural and genuinely warranted.
 
 Because the `tags` are a controlled vocabulary and are used conservatively, your description is also the place for putting keywords.
-After drafting your description, take a moment to reread it along with the tags and if there are any important keywords or names or concepts or synonyms missing that the work is about,
+After drafting your description, take a moment to reread it along with the tags and if there are any important keywords or names or concepts or synonyms missing that the work is primarily about,
 see if there's a natural way to include those additional search terms into your description.
-Err on the side of readability, though, and only add keywords if someone searching that keyword would be happy to discover this piece (i.e. there's no need to add historical figures that the work only mentions in passing).
+There's no need to work in evey historical figure that the work mentions in passing!
+Err on the side of readability and only add keywords if someone searching for that keyword would be happy to discover this piece.
 
-Below the quotes and summary / description paragraph is the place to add miscellaneous notes, such as important context about the work's creation or reception, links to closely related works or noteworthy responses, your personal reflections on the work, any significant mistakes you spotted in the work, any suggestions for how to teach with this work, etc.
-Most works don't need such notes, but this is where to place them if you have them.
+Below the quotes and summary / description paragraph is the place to add miscellaneous notes, such as important context about the work's creation or reception, links to closely related works or noteworthy responses, your personal reflections on the work, any notable caveats, limitations, or significant mistakes you spotted in the work, any suggestions for creative uses of the work in the classroom, etc.
+Most works don't need such notes, but this is where to place them if you have any.
 
 This markdown is processed into HTML by Kramdown.
 If you're unfamiliar, [here is their syntax documentation](https://kramdown.gettalong.org/quickref.html).
